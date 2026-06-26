@@ -10,6 +10,11 @@
 * Hough Line Transform(HoughLinesP)
 * Angle Filtering
 
+## 使用技術
+* Python
+* OpenCV
+* NumPy
+
 ## 使用手法
 
 ### HoughLinesP
